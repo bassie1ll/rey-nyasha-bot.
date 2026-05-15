@@ -1,0 +1,10 @@
+services:
+  - type: worker
+    name: rey-nyasha-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: TELEGRAM_TOKEN
+        value: 8652904050:AAH-7__ZMmisdNnzXqG1vnGuhh072RicN5k
+    plan: free
